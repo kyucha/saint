@@ -78,6 +78,7 @@ h3 {
 	top: 50%;
 	transform: translate(-50%, -50%);
 	width: 100px;
+	text-align: center;
 }
 
 .name {
@@ -177,6 +178,11 @@ nav li {
     left: 50%;
     top: calc(50% - 170px);
     transform: translate(-50%, -50%);
+    width: 150px;
+  }
+
+  .logo img {
+  	width: 80px;
   }
 
   .name {
@@ -184,7 +190,6 @@ nav li {
   	color: white;
   	font-family: avenir;
   	padding: 5px;
-  	text-align: center;
   }
 
   nav {
