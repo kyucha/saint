@@ -127,21 +127,22 @@ nav li {
 	}
 
 	.container {
-		grid-template-columns: 1fr;
+    grid-template-columns: 1fr;
 	}
 
 	.content {
 		width: 95%;
-		margin-top: 2.8em;
+		height: 95vh;
 	}
 
 	.hamburger {
 		display: block;
-		position: absolute;
+		text-align: left;
 		font-size: 3em;
 		line-height: 0.9em;
 		background: none;
 		border: none;
+		color: black;
 		top: -0.1em;
 		cursor: pointer;
 		z-index: 99;
