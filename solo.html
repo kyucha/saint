@@ -31,10 +31,41 @@
       <li>scores</li>
     </a>
   
+  <li><a href="#tally-open=OQGWpk&tally-layout=modal">contact</a></li>
+</nav>
+
+      <nav class="hamburger-links">
+  
+    <a href="/" >
+      <li>home</li>
+    </a>
+  
+    <a href="/about" >
+      <li>about</li>
+    </a>
+  
+    <a href="/solo" class="current">
+      <li>solo</li>
+    </a>
+  
+    <a href="/scores" >
+      <li>scores</li>
+    </a>
+  
   <li>
     <a href="#tally-open=OQGWpk&tally-layout=modal">contact</a>
   </li>
 </nav>
+
+<button class="hamburger">
+    ≡
+</button>
+
+<script>
+  document.querySelector('.hamburger').addEventListener('click', () => {
+    document.querySelector('.hamburger-links').classList.toggle('active');
+  });
+</script>
   		<div class="content">
   			
   

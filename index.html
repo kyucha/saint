@@ -31,21 +31,64 @@
       <li>scores</li>
     </a>
   
+  <li><a href="#tally-open=OQGWpk&tally-layout=modal">contact</a></li>
+</nav>
+
+      <nav class="hamburger-links">
+  
+    <a href="/" class="current">
+      <li>home</li>
+    </a>
+  
+    <a href="/about" >
+      <li>about</li>
+    </a>
+  
+    <a href="/solo" >
+      <li>solo</li>
+    </a>
+  
+    <a href="/scores" >
+      <li>scores</li>
+    </a>
+  
   <li>
     <a href="#tally-open=OQGWpk&tally-layout=modal">contact</a>
   </li>
 </nav>
-  		<div class="content">
-  			<div id="background" style="background-image: url('/assets/img/home.gif')"></div>
 
-<div style="
-	position: absolute;
-	left: 50%;
-	top: 50%;
-	transform: translate(-50%, -50%);
-">
-<img src="/assets/logo/png/8.png" style="width: 100px">
+<button class="hamburger">
+    ≡
+</button>
+
+<script>
+  document.querySelector('.hamburger').addEventListener('click', () => {
+    document.querySelector('.hamburger-links').classList.toggle('active');
+  });
+</script>
+  		<div class="content">
+  			<style>
+	.hamburger {
+		display: none;
+	}
+
+	nav {
+		display: block;
+		position: absolute;
+		left: 50%;
+		top: 50%;
+		transform: translate(-50%, -50%);
+		text-align: center;
+	}
+</style>
+
+<div id="background" style="background-image: url('/assets/img/home.gif')"></div>
+
+<div class="logo">
+	<img src="/assets/logo/png/8.png"><div class="name">saint miyale</div>
 </div>
+
+
   		</div>
   	</div>
 
